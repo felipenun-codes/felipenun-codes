@@ -19,6 +19,29 @@ ideias em soluções através da tecnologia.
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
+## 🚀 Projetos realizados
+
+### 🛡️ SentinelaLog
+
+Sistema de monitoramento de acessos e detecção de
+anomalias desenvolvido em Python, com foco em segurança
+da informação, auditoria e identificação de atividades
+suspeitas em ambientes computacionais.
+
+### 🚦 Semáforo Inteligente
+
+Projeto de tecnologia assistiva voltado à acessibilidade
+urbana na cidade do Recife. Consiste em um semáforo
+inteligente que ajusta a intensidade do sinal sonoro
+de acordo com a movimentação de pessoas, auxiliando
+pessoas com deficiência visual.
+
+### 🌐 Portfólio Pessoal
+
+Website pessoal criado para apresentar minha trajetória,
+conhecimentos, projetos e interesses, utilizando
+tecnologias de desenvolvimento web.
+
 ## 📚 Atualmente estudando
 
 - Desenvolvimento de software
