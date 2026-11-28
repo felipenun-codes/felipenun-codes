@@ -1,12 +1,12 @@
-# Olá, eu sou Felipe Nunes! 👋
+# Hi, I'm Felipe Nunes! 👋
 
-Sou estudante e entusiasta da tecnologia, com interesse
-em programação, inovação e desenvolvimento de software.
+I'm a student and technology enthusiast with an interest
+in programming, innovation, and software development.
 
-Busco aprimorar meus conhecimentos e transformar
-ideias em soluções através da tecnologia.
+I'm constantly improving my skills and turning ideas
+into solutions through technology.
 
-## 💻 Linguagens e tecnologias
+## 💻 Languages & Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -19,54 +19,60 @@ ideias em soluções através da tecnologia.
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## 🚀 Projetos realizados
+## 🚀 Completed Projects
 
 ### 🛡️ SentinelaLog
 
-Sistema de monitoramento de acessos e detecção de
-anomalias desenvolvido em Python, com foco em segurança
-da informação, auditoria e identificação de atividades
-suspeitas em ambientes computacionais.
+An access monitoring and anomaly detection system
+built with Python, focused on information security,
+auditing, and identifying suspicious activities
+in computing environments.
 
-### 🚦 Semáforo Inteligente
+### 🚦 Smart Traffic Light
 
-Projeto de tecnologia assistiva voltado à acessibilidade
-urbana na cidade do Recife. Consiste em um semáforo
-inteligente que ajusta a intensidade do sinal sonoro
-de acordo com a movimentação de pessoas, auxiliando
-pessoas com deficiência visual.
+An assistive technology project focused on urban
+accessibility in Recife, Brazil. The smart traffic
+light adjusts its sound intensity according to
+pedestrian activity, helping visually impaired
+people navigate urban environments.
 
-### 🌐 Portfólio Pessoal
+### 🌐 Personal Portfolio
 
-Website pessoal criado para apresentar minha trajetória,
-conhecimentos, projetos e interesses, utilizando
-tecnologias de desenvolvimento web.
+A personal website created to showcase my journey,
+technical skills, projects, and interests using
+web development technologies.
 
-## 📚 Atualmente estudando
+## 📚 Currently Learning
 
-- Desenvolvimento de software
-- Lógica de programação
-- Desenvolvimento web
-- Arduino e sistemas embarcados
+- Software Development
+- Programming Logic
+- Web Development
+- Arduino and Embedded Systems
 
-## 🎯 Áreas de interesse
+## 🎯 Areas of Interest
 
-- Desenvolvimento de software
-- Segurança da informação
-- Automação e robótica
-- Tecnologia assistiva e acessibilidade
-- Inovação tecnológica
+- Software Development
+- Cybersecurity
+- Automation and Robotics
+- Assistive Technology and Accessibility
+- Technological Innovation
 
-## 🌐 Meu portfólio
+## 🌐 My Portfolio
 
-Conheça mais sobre mim, meus projetos e minha
-trajetória no mundo da tecnologia.
+Discover more about me, my projects,
+and my journey in technology.
 
-[![Portfólio](https://img.shields.io/badge/Acesse_meu_Portfólio-8B6914?style=for-the-badge&logo=googlechrome&logoColor=white)](https://felipenun-codes.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-8B6914?style=for-the-badge&logo=googlechrome&logoColor=white)](https://felipenun-codes.github.io/portfolio/)
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub Statistics
 
 <p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=felipenun-codes&show_icons=true&theme=github_dark&hide_border=true"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipenun-codes&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Always learning, building, and evolving through technology.</i>
 </p>
